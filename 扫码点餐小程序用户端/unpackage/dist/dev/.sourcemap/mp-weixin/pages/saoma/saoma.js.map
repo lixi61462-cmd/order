@@ -1,0 +1,1 @@
+{"version":3,"file":"saoma.js","sources":["../HBuilderX.5.07.2026041610-alpha/HBuilderX/plugins/uniapp-cli-vite/uniPage:/cGFnZXMvc2FvbWEvc2FvbWEudnVl"],"sourcesContent":["import MiniProgramPage from 'D:/HBuilder X/扫码点餐小程序用户端/pages/saoma/saoma.vue'\nwx.createPage(MiniProgramPage)"],"names":[],"mappings":";;;;;;;AACA,GAAG,WAAW,eAAe;"}

@@ -1,0 +1,9 @@
+{
+  "navigationBarBackgroundColor": "#339bd1",
+  "navigationStyle": "custom",
+  "usingComponents": {
+    "home": "../skeleton-view/home",
+    "cart": "./components/shopping-cart",
+    "details": "./components/goods-details"
+  }
+}

@@ -1,0 +1,1 @@
+{"version":3,"file":"my-order.js","sources":["../HBuilderX.5.07.2026041610-alpha/HBuilderX/plugins/uniapp-cli-vite/uniPage:/cGFnZXMvbXktb3JkZXIvbXktb3JkZXIudnVl"],"sourcesContent":["import MiniProgramPage from 'D:/HBuilder X/扫码点餐小程序用户端/pages/my-order/my-order.vue'\nwx.createPage(MiniProgramPage)"],"names":[],"mappings":";;;;;;;;;;;AACA,GAAG,WAAW,eAAe;"}

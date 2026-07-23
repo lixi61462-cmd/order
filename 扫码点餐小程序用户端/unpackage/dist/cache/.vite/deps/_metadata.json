@@ -1,0 +1,25 @@
+{
+  "hash": "cdbc73d1",
+  "configHash": "d2ac9863",
+  "lockfileHash": "02c42682",
+  "browserHash": "5d9d75d3",
+  "optimized": {
+    "goeasy": {
+      "src": "../../../../../node_modules/goeasy/goeasy.min.js",
+      "file": "goeasy.js",
+      "fileHash": "f082efe5",
+      "needsInterop": true
+    },
+    "moment": {
+      "src": "../../../../../node_modules/moment/dist/moment.js",
+      "file": "moment.js",
+      "fileHash": "d72f1309",
+      "needsInterop": false
+    }
+  },
+  "chunks": {
+    "chunk-TDUMLE5V": {
+      "file": "chunk-TDUMLE5V.js"
+    }
+  }
+}

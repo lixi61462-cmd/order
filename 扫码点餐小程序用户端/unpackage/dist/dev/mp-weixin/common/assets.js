@@ -1,0 +1,20 @@
+"use strict";
+const _imports_0$3 = "/static/sousuo.png";
+const _imports_1$1 = "/static/tab/fenxiang.svg";
+const _imports_2$1 = "/static/tab/dingdan.svg";
+const _imports_1 = "/static/tab/jianhao.png";
+const _imports_2 = "/static/tab/jia.png";
+const _imports_5 = "/static/cart.png";
+const _imports_0$2 = "/static/tab/zhankai.svg";
+const _imports_0$1 = "/static/tab/qingkong.svg";
+const _imports_0 = "/static/tab/guanbi.png";
+exports._imports_0 = _imports_0$3;
+exports._imports_0$1 = _imports_0$2;
+exports._imports_0$2 = _imports_0$1;
+exports._imports_0$3 = _imports_0;
+exports._imports_1 = _imports_1$1;
+exports._imports_1$1 = _imports_1;
+exports._imports_2 = _imports_2$1;
+exports._imports_2$1 = _imports_2;
+exports._imports_5 = _imports_5;
+//# sourceMappingURL=../../.sourcemap/mp-weixin/common/assets.js.map
